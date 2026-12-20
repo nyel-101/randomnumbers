@@ -5,6 +5,7 @@ A project repository for randomnumbers.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `furry/`
 - `fury/`
 - `randomnumbers/`
